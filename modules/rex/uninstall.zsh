@@ -3,4 +3,4 @@ set -eu
 
 source "${0:A:h:h:h}/lib/pkg.zsh"
 
-brew_install tmux
+cask_uninstall rex-app

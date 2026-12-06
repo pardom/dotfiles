@@ -4,7 +4,7 @@
 #
 #   source "${0:A:h:h:h}/lib/pkg.zsh"
 #   brew_install fzf
-#   cask_install ghostty
+#   cask_install rex-app
 #
 # switch runs these scripts under `zsh -f`, so this file puts Homebrew on
 # PATH itself. It also loads the XDG defaults, so a script run by hand finds

@@ -9,17 +9,11 @@ hook = "source %f"
 supported-systems = ["base16"]
 
 [[items]]
-path = "https://github.com/tinted-theming/tinted-tmux"
-name = "tinted-tmux"
-hook = "tmux run 2> /dev/null && tmux source-file %f"
-themes-dir = "colors"
-
-[[items]]
-name = "tinted-herdr"
-path = "https://github.com/pardom/tinted-herdr"
+name = "tinted-rex"
+path = "ssh://git@github.com/pardom/tinted-rex.git"
 themes-dir = "themes"
 supported-systems = ["base16", "base24"]
-hook = "mkdir -p \"$HOME/.config/herdr-app/themes\" && cp -f \"$TINTY_THEME_FILE_PATH\" \"$HOME/.config/herdr-app/themes/tinted.json\""
+hook = "mkdir -p \"$HOME/.config/rex/themes\" && cp -f \"$TINTY_THEME_FILE_PATH\" \"$HOME/.config/rex/themes/Tinted\" && rex do client.theme.import path=\"$HOME/.config/rex/themes/Tinted\" && rex do client.setting.interface.appearance.scheme value=\"$TINTY_SCHEME_VARIANT\""
 
 [[items]]
 name = "tinted-claude-code"
@@ -28,3 +22,10 @@ themes-dir = "scripts"
 theme-file-extension = ".js"
 supported-systems = ["base16", "base24", "tinted8"]
 hook = "mkdir -p \"$HOME/.claude/themes\" && node \"$TINTY_THEME_FILE_PATH\" > \"$HOME/.claude/themes/tinty.json\""
+
+[[items]]
+name = "tinted-zed"
+path = "https://github.com/tinted-theming/tinted-zed"
+themes-dir = "themes"
+supported-systems = ["base16", "base24"]
+hook = "cp -f \"$TINTY_THEME_FILE_PATH\" ~/.config/zed/themes/"
