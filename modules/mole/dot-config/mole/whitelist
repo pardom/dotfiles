@@ -1,0 +1,28 @@
+# mole_whitelist_format=2
+#
+# Paths that `mo clean` must not remove. Once this file exists, it replaces
+# Mole's default whitelist, so the defaults are repeated below. Mole always
+# merges its hard safety entries on top of this file.
+
+# Antidote clones every plugin repository here, and deleting the clones forces
+# a full re-clone on the next shell start.
+$HOME/Library/Caches/antidote
+
+# Mole defaults (DEFAULT_WHITELIST_PATTERNS in lib/core/base.sh, Mole 1.76.0).
+$HOME/Library/Caches/ms-playwright
+$HOME/Library/Caches/camoufox*
+$HOME/Library/Caches/Cypress*
+$HOME/.gradle/caches/*
+$HOME/.gradle/daemon/*
+$HOME/.ollama/models/*
+$HOME/Library/Caches/com.nssurge.surge-mac/*
+$HOME/Library/Application Support/com.nssurge.surge-mac/*
+$HOME/Library/Caches/org.R-project.R/R/renv/*
+$HOME/Library/Caches/JetBrains*
+$HOME/Library/Caches/com.jetbrains.toolbox*
+$HOME/Library/Caches/tealdeer/tldr-pages
+$HOME/Library/Application Support/JetBrains*
+$HOME/Library/Caches/com.apple.finder
+$HOME/Library/Mobile Documents*
+FINDER_METADATA
+DS_STORE
