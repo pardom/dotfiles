@@ -22,10 +22,3 @@ themes-dir = "scripts"
 theme-file-extension = ".js"
 supported-systems = ["base16", "base24", "tinted8"]
 hook = "mkdir -p \"$HOME/.claude/themes\" && node \"$TINTY_THEME_FILE_PATH\" > \"$HOME/.claude/themes/tinty.json\""
-
-[[items]]
-name = "tinted-zed"
-path = "https://github.com/tinted-theming/tinted-zed"
-themes-dir = "themes"
-supported-systems = ["base16", "base24"]
-hook = "cp -f \"$TINTY_THEME_FILE_PATH\" ~/.config/zed/themes/"
